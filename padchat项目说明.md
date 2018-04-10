@@ -6,4 +6,5 @@ Padchat项目提供基于微信ipad协议的个人微信号操作接口。
 两者需要结合使用，如果使用非nodejs语言开发，可自行参考`padchat-sdk`编写其他语音的sdk实现。
 
 padchat-sdk项目地址： https://www.github.com/binsee/padchat-sdk
+
 线上测试接口：`ws://52.80.182.103:7777`
